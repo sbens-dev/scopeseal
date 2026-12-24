@@ -2,14 +2,14 @@
 
 ### Get change orders signed before the extra work starts.
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-scopeseal--7ik7.onrender.com-17514a?style=for-the-badge)](https://scopeseal-7ik7.onrender.com)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-scopeseal--7ik7.onrender.com-17514a?style=for-the-badge)](https://scopeseal-7lk7.onrender.com/)
 [![Next.js 15](https://img.shields.io/badge/Next.js-15-black?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org)
 [![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org)
 [![SQLite](https://img.shields.io/badge/SQLite-better--sqlite3-003B57?style=for-the-badge&logo=sqlite&logoColor=white)](https://github.com/WiseLibs/better-sqlite3)
 [![58 Tests](https://img.shields.io/badge/Tests-58%20passing-1e6b4a?style=for-the-badge&logo=vitest&logoColor=white)](https://github.com/sbens-dev/scopeseal)
 [![MIT](https://img.shields.io/badge/License-MIT-a8844d?style=for-the-badge)](https://github.com/sbens-dev/scopeseal)
 
-**Live app:** [https://scopeseal-7ik7.onrender.com](https://scopeseal-7ik7.onrender.com) · **Repository:** [https://github.com/sbens-dev/scopeseal](https://github.com/sbens-dev/scopeseal)
+**Live app:** [https://scopeseal-7lk7.onrender.com/](https://scopeseal-7lk7.onrender.com/) · **Repository:** [https://github.com/sbens-dev/scopeseal](https://github.com/sbens-dev/scopeseal)
 
 ScopeSeal turns the awkward "can you also do one more thing?" moment into a clear, timestamped change-order approval your customer signs from their phone — **no client account, no app, no PDF chase.**
 
@@ -35,7 +35,7 @@ No payments, lending, financing, or interest. ScopeSeal records scope authorizat
 
 ### A. Owner demo (see the dashboard)
 
-1. Open [https://scopeseal-7ik7.onrender.com/login](https://scopeseal-7ik7.onrender.com/login).
+1. Open [https://scopeseal-7lk7.onrender.com//login](https://scopeseal-7lk7.onrender.com//login).
 2. Sign in with:
    - **Email:** `demo@scopeseal.app`
    - **Password:** `ScopeSeal-demo-2026`
