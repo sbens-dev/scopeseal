@@ -31,6 +31,22 @@ No payments, lending, financing, or interest. ScopeSeal records scope authorizat
 
 ---
 
+## Product Screenshots
+
+### Landing & Interactive Preview
+
+![ScopeSeal landing page and interactive preview](docs/screenshots/landing-desktop.png)
+
+### Owner Workspace Ledger
+
+![ScopeSeal owner dashboard ledger](docs/screenshots/dashboard.png)
+
+### Mobile Approval & Sealed SHA-256 Receipt
+
+![ScopeSeal mobile approval receipt with SHA-256 verification](docs/screenshots/approved-receipt-mobile.png)
+
+---
+
 ## 60-Second Interactive Walkthrough
 
 ### A. Owner demo (see the dashboard)
