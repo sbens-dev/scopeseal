@@ -2,7 +2,7 @@
 
 ### Get change orders signed before the extra work starts.
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-scopeseal--7ik7.onrender.com-17514a?style=for-the-badge)](https://scopeseal-7lk7.onrender.com/)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-scopeseal--7lk7.onrender.com-17514a?style=for-the-badge)](https://scopeseal-7lk7.onrender.com/)
 [![Next.js 15](https://img.shields.io/badge/Next.js-15-black?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org)
 [![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org)
 [![SQLite](https://img.shields.io/badge/SQLite-better--sqlite3-003B57?style=for-the-badge&logo=sqlite&logoColor=white)](https://github.com/WiseLibs/better-sqlite3)
