@@ -1,0 +1,10 @@
+node_modules
+.next
+.git
+.gitignore
+data
+*.db*
+npm-debug.log*
+README.md
+odd
+.agents

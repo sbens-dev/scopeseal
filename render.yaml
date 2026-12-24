@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: scopeseal
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_PATH
+        value: /tmp/scopeseal.db
+      - key: NEXT_PUBLIC_APP_URL
+        sync: false
+      - key: APP_HASH_SALT
+        generateValue: true
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: DEMO_EMAIL
+        value: demo@scopeseal.app
+      - key: DEMO_PASSWORD
+        value: ScopeSeal-demo-2026
